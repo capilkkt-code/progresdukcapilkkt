@@ -1,0 +1,1175 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informasi Pelayanan Disdukcapil - Kab. Kepulauan Tanimbar 2025</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&amp;family=Source+Sans+Pro:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    :root {
+      --primary-blue: #1a365d;
+      --secondary-blue: #2c5282;
+      --accent-gold: #d69e2e;
+      --light-bg: #f7fafc;
+      --text-dark: #1a202c;
+    }
+    
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    .font-heading {
+      font-family: 'Merriweather', Georgia, serif;
+    }
+    
+    .font-body {
+      font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    
+    @keyframes scaleIn {
+      from {
+        opacity: 0;
+        transform: scale(0.9);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+    
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+    
+    @keyframes countUp {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    
+    .animate-fade-in-up {
+      animation: fadeInUp 0.8s ease-out forwards;
+    }
+    
+    .animate-fade-in {
+      animation: fadeIn 0.6s ease-out forwards;
+    }
+    
+    .animate-scale-in {
+      animation: scaleIn 0.5s ease-out forwards;
+    }
+    
+    .animate-slide-in-left {
+      animation: slideInLeft 0.6s ease-out forwards;
+    }
+    
+    .delay-100 { animation-delay: 0.1s; }
+    .delay-200 { animation-delay: 0.2s; }
+    .delay-300 { animation-delay: 0.3s; }
+    .delay-400 { animation-delay: 0.4s; }
+    .delay-500 { animation-delay: 0.5s; }
+    .delay-600 { animation-delay: 0.6s; }
+    
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+    
+    .card-hover:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(26, 54, 93, 0.15);
+    }
+    
+    .btn-primary {
+      background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+      transition: all 0.3s ease;
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(26, 54, 93, 0.3);
+    }
+    
+    .gradient-header {
+      background: linear-gradient(135deg, #1a365d 0%, #2c5282 50%, #1a365d 100%);
+    }
+    
+    .gradient-hero {
+      background: linear-gradient(180deg, #1a365d 0%, #2c5282 100%);
+    }
+    
+    .stat-card {
+      background: linear-gradient(145deg, #ffffff 0%, #f7fafc 100%);
+    }
+    
+    .gold-accent {
+      color: #d69e2e;
+    }
+    
+    .gold-bg {
+      background-color: #d69e2e;
+    }
+    
+    .bar-chart-bar {
+      transition: height 1s ease-out, opacity 0.5s ease-out;
+    }
+    
+    .pie-segment {
+      transition: transform 0.3s ease;
+      transform-origin: center;
+    }
+    
+    .pie-segment:hover {
+      transform: scale(1.05);
+    }
+    
+    .nav-link {
+      position: relative;
+    }
+    
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #d69e2e;
+      transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 100%;
+    }
+    
+    .section-divider {
+      height: 4px;
+      background: linear-gradient(90deg, transparent, #d69e2e, transparent);
+    }
+    
+    .tooltip-container {
+      position: relative;
+    }
+    
+    .tooltip-text {
+      visibility: hidden;
+      opacity: 0;
+      position: absolute;
+      bottom: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1a365d;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      white-space: nowrap;
+      z-index: 50;
+      transition: opacity 0.3s, visibility 0.3s;
+    }
+    
+    .tooltip-container:hover .tooltip-text {
+      visibility: visible;
+      opacity: 1;
+    }
+    
+    .commitment-icon {
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #1a365d, #2c5282);
+      color: white;
+      margin: 0 auto 16px;
+    }
+    
+    .page-section {
+      opacity: 0;
+    }
+    
+    .page-section.visible {
+      opacity: 1;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full font-body bg-gray-50 text-gray-800 overflow-auto">
+  <div id="app-container" class="w-full min-h-full"><!-- Sticky Navigation -->
+   <nav id="main-nav" class="fixed top-0 left-0 right-0 z-50 gradient-header shadow-lg transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex items-center justify-between h-16 md:h-20"><!-- Logo & Title -->
+      <div class="flex items-center space-x-3">
+       <div class="w-10 h-10 md:w-12 md:h-12 bg-white rounded-full flex items-center justify-center shadow-md">
+        <svg class="w-6 h-6 md:w-8 md:h-8 text-blue-900" viewbox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7v10c0 5.55 3.84 10.74 10 12 6.16-1.26 10-6.45 10-12V7l-10-5zm0 2.18l8 4v8.82c0 4.53-3.13 8.72-8 9.88-4.87-1.16-8-5.35-8-9.88V8.18l8-4z" /> <path d="M12 6c-2.21 0-4 1.79-4 4 0 1.95 1.4 3.57 3.25 3.92V17h1.5v-3.08c1.85-.35 3.25-1.97 3.25-3.92 0-2.21-1.79-4-4-4zm0 6c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z" />
+        </svg>
+       </div>
+       <div class="hidden sm:block">
+        <h1 class="text-white font-heading font-bold text-sm md:text-base">DISDUKCAPIL</h1>
+        <p class="text-blue-200 text-xs">Kab. Kepulauan Tanimbar</p>
+       </div>
+      </div><!-- Desktop Navigation -->
+      <div class="hidden md:flex items-center space-x-8"><a href="#beranda" class="nav-link text-white hover:text-yellow-400 transition-colors font-semibold">Beranda</a> <a href="#pendaftaran" class="nav-link text-white hover:text-yellow-400 transition-colors font-semibold">Pendaftaran Penduduk</a> <a href="#pencatatan" class="nav-link text-white hover:text-yellow-400 transition-colors font-semibold">Pencatatan Sipil</a> <a href="#transparansi" class="nav-link text-white hover:text-yellow-400 transition-colors font-semibold">Transparansi</a>
+      </div><!-- Mobile Menu Button --> <button id="mobile-menu-btn" class="md:hidden text-white p-2 rounded-lg hover:bg-blue-800 transition-colors">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+       </svg></button>
+     </div><!-- Mobile Menu -->
+     <div id="mobile-menu" class="hidden md:hidden pb-4">
+      <div class="flex flex-col space-y-2"><a href="#beranda" class="text-white hover:text-yellow-400 py-2 px-4 rounded-lg hover:bg-blue-800 transition-colors">Beranda</a> <a href="#pendaftaran" class="text-white hover:text-yellow-400 py-2 px-4 rounded-lg hover:bg-blue-800 transition-colors">Pendaftaran Penduduk</a> <a href="#pencatatan" class="text-white hover:text-yellow-400 py-2 px-4 rounded-lg hover:bg-blue-800 transition-colors">Pencatatan Sipil</a> <a href="#transparansi" class="text-white hover:text-yellow-400 py-2 px-4 rounded-lg hover:bg-blue-800 transition-colors">Transparansi</a>
+      </div>
+     </div>
+    </div>
+   </nav><!-- Hero Section / Beranda -->
+   <section id="beranda" class="gradient-hero pt-24 md:pt-32 pb-16 md:pb-24 relative overflow-hidden"><!-- Decorative Elements -->
+    <div class="absolute top-0 right-0 w-64 h-64 bg-blue-600 rounded-full opacity-10 transform translate-x-1/2 -translate-y-1/2"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-yellow-500 rounded-full opacity-5 transform -translate-x-1/2 translate-y-1/2"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+     <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center"><!-- Text Content -->
+      <div class="text-center md:text-left">
+       <div class="inline-block bg-yellow-500 text-blue-900 px-4 py-1 rounded-full text-sm font-bold mb-4 animate-fade-in">
+        📊 Data Tahun 2025
+       </div>
+       <h1 id="main-title" class="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 leading-tight animate-fade-in-up">Informasi Pelayanan Administrasi Kependudukan</h1>
+       <p id="subtitle" class="text-lg md:text-xl text-blue-100 mb-6 animate-fade-in-up delay-100">Dinas Kependudukan dan Pencatatan Sipil<br>
+         Kabupaten Kepulauan Tanimbar</p>
+       <p class="text-blue-200 mb-8 animate-fade-in-up delay-200">Menyajikan data pelayanan publik secara transparan dan akuntabel untuk masyarakat Kepulauan Tanimbar.</p><!-- CTA Buttons -->
+       <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start animate-fade-in-up delay-300"><a href="#pendaftaran" class="btn-primary text-white px-6 py-3 rounded-xl font-bold text-center shadow-lg flex items-center justify-center space-x-2">
+         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2" />
+         </svg><span>Pendaftaran Penduduk</span> </a> <a href="#pencatatan" class="bg-white text-blue-900 px-6 py-3 rounded-xl font-bold text-center shadow-lg hover:bg-yellow-400 transition-all duration-300 flex items-center justify-center space-x-2">
+         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+         </svg><span>Pencatatan Sipil</span> </a>
+       </div>
+      </div><!-- Hero Illustration -->
+      <div class="flex justify-center animate-scale-in delay-200">
+       <div class="relative w-full max-w-md">
+        <svg viewbox="0 0 400 350" class="w-full h-auto"><!-- Background Circle --> <circle cx="200" cy="175" r="150" fill="rgba(255,255,255,0.1)" /> <!-- Building --> <rect x="120" y="100" width="160" height="150" rx="8" fill="white" opacity="0.95" /> <rect x="140" y="120" width="40" height="30" rx="4" fill="#2c5282" /> <rect x="220" y="120" width="40" height="30" rx="4" fill="#2c5282" /> <rect x="140" y="170" width="40" height="30" rx="4" fill="#2c5282" /> <rect x="220" y="170" width="40" height="30" rx="4" fill="#2c5282" /> <rect x="170" y="200" width="60" height="50" rx="4" fill="#d69e2e" /> <!-- Roof --> <polygon points="100,100 200,50 300,100" fill="#1a365d" /> <circle cx="200" cy="75" r="15" fill="#d69e2e" /> <!-- People --> <circle cx="80" cy="220" r="15" fill="#d69e2e" /> <rect x="65" y="240" width="30" height="40" rx="8" fill="#2c5282" /> <circle cx="320" cy="220" r="15" fill="#d69e2e" /> <rect x="305" y="240" width="30" height="40" rx="8" fill="#1a365d" /> <!-- Document Icons --> <rect x="60" y="290" width="25" height="35" rx="3" fill="white" stroke="#2c5282" stroke-width="2" /> <line x1="65" y1="300" x2="80" y2="300" stroke="#2c5282" stroke-width="2" /> <line x1="65" y1="308" x2="80" y2="308" stroke="#2c5282" stroke-width="2" /> <rect x="315" y="290" width="25" height="35" rx="3" fill="white" stroke="#1a365d" stroke-width="2" /> <line x1="320" y1="300" x2="335" y2="300" stroke="#1a365d" stroke-width="2" /> <line x1="320" y1="308" x2="335" y2="308" stroke="#1a365d" stroke-width="2" />
+        </svg>
+       </div>
+      </div>
+     </div><!-- Statistics Counter -->
+     <div class="mt-12 md:mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+      <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 md:p-6 text-center animate-fade-in-up delay-400">
+       <div class="text-2xl md:text-4xl font-bold text-yellow-400 counter" data-target="68730">
+        0
+       </div>
+       <div class="text-blue-200 text-sm md:text-base mt-1">
+        Total Layanan
+       </div>
+      </div>
+      <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 md:p-6 text-center animate-fade-in-up delay-500">
+       <div class="text-2xl md:text-4xl font-bold text-yellow-400 counter" data-target="9">
+        0
+       </div>
+       <div class="text-blue-200 text-sm md:text-base mt-1">
+        Jenis Layanan Dukcapil
+       </div>
+      </div>
+      <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 md:p-6 text-center animate-fade-in-up delay-600">
+       <div class="text-2xl md:text-4xl font-bold text-yellow-400 counter" data-target="5">
+        0
+       </div>
+       <div class="text-blue-200 text-sm md:text-base mt-1">
+        Jenis Layanan Capil
+       </div>
+      </div>
+      <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4 md:p-6 text-center animate-fade-in-up delay-600">
+       <div class="text-2xl md:text-4xl font-bold text-white">
+        2025
+       </div>
+       <div class="text-blue-200 text-sm md:text-base mt-1">
+        Tahun Data
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Section Divider -->
+   <div class="section-divider"></div><!-- Pendaftaran Penduduk Section -->
+   <section id="pendaftaran" class="py-16 md:py-24 bg-gray-50 page-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><!-- Section Header -->
+     <div class="text-center mb-12"><span class="inline-block bg-blue-100 text-blue-900 px-4 py-1 rounded-full text-sm font-semibold mb-4"> 📋 Data Pelayanan </span>
+      <h2 class="font-heading text-2xl md:text-4xl font-bold text-blue-900 mb-4">Pelayanan Pendaftaran Penduduk</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">Rekapitulasi data pelayanan pendaftaran penduduk Tahun 2025 meliputi penerbitan KK, KTP-el, KIA, dan administrasi perpindahan penduduk.</p>
+     </div><!-- Statistics Cards -->
+     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6 mb-12"><!-- KK Terbit -->
+      <div class="stat-card rounded-xl p-4 md:p-6 shadow-lg card-hover border-l-4 border-blue-900 tooltip-container">
+       <div class="tooltip-text">
+        Kartu Keluarga yang diterbitkan untuk penduduk baru atau penggantian
+       </div>
+       <div class="flex items-center justify-center w-12 h-12 bg-blue-100 rounded-lg mb-3">
+        <svg class="w-6 h-6 text-blue-900" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+        </svg>
+       </div>
+       <div class="text-2xl md:text-3xl font-bold text-blue-900">
+        4.589
+       </div>
+       <div class="text-gray-600 text-sm">
+        Penerbitan KK
+       </div>
+      </div><!-- Perubahan KK -->
+      <div class="stat-card rounded-xl p-4 md:p-6 shadow-lg card-hover border-l-4 border-yellow-500 tooltip-container">
+       <div class="tooltip-text">
+        Perubahan data dalam Kartu Keluarga (penambahan/pengurangan anggota)
+       </div>
+       <div class="flex items-center justify-center w-12 h-12 bg-yellow-100 rounded-lg mb-3">
+        <svg class="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+        </svg>
+       </div>
+       <div class="text-2xl md:text-3xl font-bold text-blue-900">
+        12.159
+       </div>
+       <div class="text-gray-600 text-sm">
+        Perubahan KK
+       </div>
+      </div><!-- KIA -->
+      <div class="stat-card rounded-xl p-4 md:p-6 shadow-lg card-hover border-l-4 border-green-500 tooltip-container">
+       <div class="tooltip-text">
+        Kartu Identitas Anak untuk penduduk usia 0-17 tahun
+       </div>
+       <div class="flex items-center justify-center w-12 h-12 bg-green-100 rounded-lg mb-3">
+        <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+       </div>
+       <div class="text-2xl md:text-3xl font-bold text-blue-900">
+        3.442
+       </div>
+       <div class="text-gray-600 text-sm">
+        Pencetakan KIA
+       </div>
+      </div><!-- KTP Rekam -->
+      <div class="stat-card rounded-xl p-4 md:p-6 shadow-lg card-hover border-l-4 border-purple-500 tooltip-container">
+       <div class="tooltip-text">
+        Perekaman data biometrik untuk KTP Elektronik
+       </div>
+       <div class="flex items-center justify-center w-12 h-12 bg-purple-100 rounded-lg mb-3">
+        <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" />
+        </svg>
+       </div>
+       <div class="text-2xl md:text-3xl font-bold text-blue-900">
+        4.542
+       </div>
+       <div class="text-gray-600 text-sm">
+        KTP-el Rekam
+       </div>
+      </div><!-- KTP Cetak -->
+      <div class="stat-card rounded-xl p-4 md:p-6 shadow-lg card-hover border-l-4 border-red-500 tooltip-container">
+       <div class="tooltip-text">
+        Pencetakan fisik KTP Elektronik
+       </div>
+       <div class="flex items-center justify-center w-12 h-12 bg-red-100 rounded-lg mb-3">
+        <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2" />
+        </svg>
+       </div>
+       <div class="text-2xl md:text-3xl font-bold text-blue-900">
+        14.578
+       </div>
+       <div class="text-gray-600 text-sm">
+        KTP-el Cetak
+       </div>
+      </div>
+     </div><!-- Charts Row -->
+     <div class="grid lg:grid-cols-2 gap-8 mb-12"><!-- Bar Chart -->
+      <div class="bg-white rounded-2xl shadow-lg p-6 md:p-8">
+       <h3 class="font-heading text-lg md:text-xl font-bold text-blue-900 mb-6">Grafik Pelayanan Dokumen</h3>
+       <div class="relative h-64 md:h-72">
+        <svg viewbox="0 0 500 280" class="w-full h-full"><!-- Grid Lines --> <line x1="60" y1="40" x2="480" y2="40" stroke="#e5e7eb" stroke-width="1" /> <line x1="60" y1="90" x2="480" y2="90" stroke="#e5e7eb" stroke-width="1" /> <line x1="60" y1="140" x2="480" y2="140" stroke="#e5e7eb" stroke-width="1" /> <line x1="60" y1="190" x2="480" y2="190" stroke="#e5e7eb" stroke-width="1" /> <line x1="60" y1="240" x2="480" y2="240" stroke="#e5e7eb" stroke-width="1" /> <!-- Y-axis Labels --> <text x="50" y="44" text-anchor="end" class="fill-gray-500" font-size="11">
+          15K
+         </text> <text x="50" y="94" text-anchor="end" class="fill-gray-500" font-size="11">
+          12K
+         </text> <text x="50" y="144" text-anchor="end" class="fill-gray-500" font-size="11">
+          8K
+         </text> <text x="50" y="194" text-anchor="end" class="fill-gray-500" font-size="11">
+          4K
+         </text> <text x="50" y="244" text-anchor="end" class="fill-gray-500" font-size="11">
+          0
+         </text> <!-- Bars --> <rect x="80" y="179" width="50" height="61" rx="4" fill="#1a365d" class="bar-chart-bar" /> <rect x="150" y="78" width="50" height="162" rx="4" fill="#d69e2e" class="bar-chart-bar" /> <rect x="220" y="194" width="50" height="46" rx="4" fill="#059669" class="bar-chart-bar" /> <rect x="290" y="180" width="50" height="60" rx="4" fill="#7c3aed" class="bar-chart-bar" /> <rect x="360" y="43" width="50" height="197" rx="4" fill="#dc2626" class="bar-chart-bar" /> <!-- X-axis Labels --> <text x="105" y="265" text-anchor="middle" class="fill-gray-600" font-size="10">
+          KK Terbit
+         </text> <text x="175" y="265" text-anchor="middle" class="fill-gray-600" font-size="10">
+          Perubahan KK
+         </text> <text x="245" y="265" text-anchor="middle" class="fill-gray-600" font-size="10">
+          KIA
+         </text> <text x="315" y="265" text-anchor="middle" class="fill-gray-600" font-size="10">
+          KTP Rekam
+         </text> <text x="385" y="265" text-anchor="middle" class="fill-gray-600" font-size="10">
+          KTP Cetak
+         </text> <!-- Value Labels --> <text x="105" y="173" text-anchor="middle" class="fill-white" font-size="10" font-weight="bold">
+          4.589
+         </text> <text x="175" y="72" text-anchor="middle" class="fill-blue-900" font-size="10" font-weight="bold">
+          12.159
+         </text> <text x="245" y="188" text-anchor="middle" class="fill-white" font-size="10" font-weight="bold">
+          3.442
+         </text> <text x="315" y="174" text-anchor="middle" class="fill-white" font-size="10" font-weight="bold">
+          4.542
+         </text> <text x="385" y="37" text-anchor="middle" class="fill-blue-900" font-size="10" font-weight="bold">
+          14.578
+         </text>
+        </svg>
+       </div>
+      </div><!-- Migration Stats -->
+      <div class="bg-white rounded-2xl shadow-lg p-6 md:p-8">
+       <h3 class="font-heading text-lg md:text-xl font-bold text-blue-900 mb-6">Data Perpindahan Penduduk</h3>
+       <div class="space-y-4"><!-- Surat Pindah -->
+        <div class="flex items-center justify-between p-4 bg-gray-50 rounded-xl tooltip-container">
+         <div class="tooltip-text">
+          Surat keterangan pindah ke luar daerah
+         </div>
+         <div class="flex items-center space-x-3">
+          <div class="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center">
+           <svg class="w-5 h-5 text-orange-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+           </svg>
+          </div>
+          <div>
+           <div class="font-semibold text-gray-800">
+            Surat Pindah
+           </div>
+           <div class="text-sm text-gray-500">
+            Keluar daerah
+           </div>
+          </div>
+         </div>
+         <div class="text-xl md:text-2xl font-bold text-orange-600">
+          4.901
+         </div>
+        </div><!-- Penduduk Pindah -->
+        <div class="flex items-center justify-between p-4 bg-gray-50 rounded-xl tooltip-container">
+         <div class="tooltip-text">
+          Jumlah jiwa yang pindah keluar daerah
+         </div>
+         <div class="flex items-center space-x-3">
+          <div class="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center">
+           <svg class="w-5 h-5 text-red-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+           </svg>
+          </div>
+          <div>
+           <div class="font-semibold text-gray-800">
+            Penduduk Pindah
+           </div>
+           <div class="text-sm text-gray-500">
+            Jiwa keluar
+           </div>
+          </div>
+         </div>
+         <div class="text-xl md:text-2xl font-bold text-red-600">
+          8.033
+         </div>
+        </div><!-- Surat Datang -->
+        <div class="flex items-center justify-between p-4 bg-gray-50 rounded-xl tooltip-container">
+         <div class="tooltip-text">
+          Surat keterangan datang dari luar daerah
+         </div>
+         <div class="flex items-center space-x-3">
+          <div class="w-10 h-10 bg-teal-100 rounded-lg flex items-center justify-center">
+           <svg class="w-5 h-5 text-teal-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+           </svg>
+          </div>
+          <div>
+           <div class="font-semibold text-gray-800">
+            Surat Datang
+           </div>
+           <div class="text-sm text-gray-500">
+            Masuk daerah
+           </div>
+          </div>
+         </div>
+         <div class="text-xl md:text-2xl font-bold text-teal-600">
+          3.102
+         </div>
+        </div><!-- Penduduk Datang -->
+        <div class="flex items-center justify-between p-4 bg-gray-50 rounded-xl tooltip-container">
+         <div class="tooltip-text">
+          Jumlah jiwa yang datang ke daerah
+         </div>
+         <div class="flex items-center space-x-3">
+          <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center">
+           <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z" />
+           </svg>
+          </div>
+          <div>
+           <div class="font-semibold text-gray-800">
+            Penduduk Datang
+           </div>
+           <div class="text-sm text-gray-500">
+            Jiwa masuk
+           </div>
+          </div>
+         </div>
+         <div class="text-xl md:text-2xl font-bold text-green-600">
+          5.587
+         </div>
+        </div>
+       </div><!-- Migration Summary -->
+       <div class="mt-6 p-4 bg-blue-50 rounded-xl border border-blue-200">
+        <div class="flex items-center justify-between"><span class="text-blue-900 font-semibold">Selisih Perpindahan</span> <span class="text-red-600 font-bold text-lg">-2.446 jiwa</span>
+        </div>
+        <p class="text-sm text-blue-700 mt-1">Penduduk keluar lebih banyak dari yang masuk</p>
+       </div>
+      </div>
+     </div><!-- Summary Table -->
+     <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+      <div class="p-6 bg-gradient-to-r from-blue-900 to-blue-800">
+       <h3 class="font-heading text-xl font-bold text-white">Tabel Ringkasan Pelayanan Pendaftaran Penduduk</h3>
+      </div>
+      <div class="overflow-x-auto">
+       <table class="w-full">
+        <thead>
+         <tr class="bg-gray-50">
+          <th class="px-6 py-4 text-left text-sm font-bold text-blue-900 uppercase tracking-wider">No</th>
+          <th class="px-6 py-4 text-left text-sm font-bold text-blue-900 uppercase tracking-wider">Jenis Layanan</th>
+          <th class="px-6 py-4 text-right text-sm font-bold text-blue-900 uppercase tracking-wider">Jumlah</th>
+         </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-100">
+         <tr class="hover:bg-blue-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">1</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">Penerbitan Kartu Keluarga (KK)</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">4.589</td>
+         </tr>
+         <tr class="hover:bg-blue-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">2</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">Perubahan Kartu Keluarga</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">12.159</td>
+         </tr>
+         <tr class="hover:bg-blue-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">3</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">Pencetakan KIA</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">3.442</td>
+         </tr>
+         <tr class="hover:bg-blue-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">4</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">KTP-el Rekam</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">4.542</td>
+         </tr>
+         <tr class="hover:bg-blue-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">5</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">KTP-el Cetak</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">14.578</td>
+         </tr>
+         <tr class="hover:bg-blue-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">6</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">Jumlah Surat Pindah</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">4.901</td>
+         </tr>
+         <tr class="hover:bg-blue-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">7</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">Jumlah Penduduk Pindah</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">8.033</td>
+         </tr>
+         <tr class="hover:bg-blue-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">8</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">Jumlah Surat Datang</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">3.102</td>
+         </tr>
+         <tr class="hover:bg-blue-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">9</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">Jumlah Penduduk Datang</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">5.587</td>
+         </tr>
+         <tr class="bg-yellow-50">
+          <td class="px-6 py-4"></td>
+          <td class="px-6 py-4 text-gray-900 font-bold">TOTAL PELAYANAN</td>
+          <td class="px-6 py-4 text-right font-bold text-yellow-600 text-xl">60.933</td>
+         </tr>
+        </tbody>
+       </table>
+      </div>
+     </div>
+    </div>
+   </section><!-- Section Divider -->
+   <div class="section-divider"></div><!-- Pencatatan Sipil Section -->
+   <section id="pencatatan" class="py-16 md:py-24 bg-white page-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><!-- Section Header -->
+     <div class="text-center mb-12"><span class="inline-block bg-yellow-100 text-yellow-800 px-4 py-1 rounded-full text-sm font-semibold mb-4"> 📜 Data Pencatatan </span>
+      <h2 class="font-heading text-2xl md:text-4xl font-bold text-blue-900 mb-4">Pelayanan Pencatatan Sipil</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">Rekapitulasi penerbitan akta-akta penting pencatatan sipil meliputi akta kelahiran, kematian, perkawinan, perceraian, dan pengesahan anak.</p>
+     </div><!-- Akta Cards -->
+     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6 mb-12"><!-- Akta Kelahiran -->
+      <div class="bg-gradient-to-br from-blue-900 to-blue-800 rounded-xl p-5 md:p-6 shadow-lg card-hover text-white tooltip-container">
+       <div class="tooltip-text bg-white text-blue-900">
+        Pencatatan kelahiran dan penerbitan akta kelahiran
+       </div>
+       <div class="w-14 h-14 bg-white/20 rounded-full flex items-center justify-center mb-4 mx-auto">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+        </svg>
+       </div>
+       <div class="text-3xl md:text-4xl font-bold text-center">
+        7.609
+       </div>
+       <div class="text-blue-200 text-sm text-center mt-2">
+        Akta Kelahiran
+       </div>
+      </div><!-- Akta Kematian -->
+      <div class="bg-gradient-to-br from-gray-700 to-gray-600 rounded-xl p-5 md:p-6 shadow-lg card-hover text-white tooltip-container">
+       <div class="tooltip-text bg-white text-gray-900">
+        Pencatatan kematian dan penerbitan akta kematian
+       </div>
+       <div class="w-14 h-14 bg-white/20 rounded-full flex items-center justify-center mb-4 mx-auto">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+       </div>
+       <div class="text-3xl md:text-4xl font-bold text-center">
+        1.261
+       </div>
+       <div class="text-gray-300 text-sm text-center mt-2">
+        Akta Kematian
+       </div>
+      </div><!-- Akta Perkawinan -->
+      <div class="bg-gradient-to-br from-pink-600 to-pink-500 rounded-xl p-5 md:p-6 shadow-lg card-hover text-white tooltip-container">
+       <div class="tooltip-text bg-white text-pink-900">
+        Pencatatan perkawinan non-muslim dan penerbitan akta
+       </div>
+       <div class="w-14 h-14 bg-white/20 rounded-full flex items-center justify-center mb-4 mx-auto">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+        </svg>
+       </div>
+       <div class="text-3xl md:text-4xl font-bold text-center">
+        1.152
+       </div>
+       <div class="text-pink-200 text-sm text-center mt-2">
+        Akta Perkawinan
+       </div>
+      </div><!-- Akta Perceraian -->
+      <div class="bg-gradient-to-br from-orange-600 to-orange-500 rounded-xl p-5 md:p-6 shadow-lg card-hover text-white tooltip-container">
+       <div class="tooltip-text bg-white text-orange-900">
+        Pencatatan perceraian non-muslim dan penerbitan akta
+       </div>
+       <div class="w-14 h-14 bg-white/20 rounded-full flex items-center justify-center mb-4 mx-auto">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636" />
+        </svg>
+       </div>
+       <div class="text-3xl md:text-4xl font-bold text-center">
+        26
+       </div>
+       <div class="text-orange-200 text-sm text-center mt-2">
+        Akta Perceraian
+       </div>
+      </div><!-- Pengesahan Anak -->
+      <div class="bg-gradient-to-br from-yellow-500 to-yellow-400 rounded-xl p-5 md:p-6 shadow-lg card-hover text-blue-900 tooltip-container">
+       <div class="tooltip-text bg-blue-900 text-white">
+        Pengakuan dan pengesahan anak oleh orang tua
+       </div>
+       <div class="w-14 h-14 bg-blue-900/20 rounded-full flex items-center justify-center mb-4 mx-auto">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+       </div>
+       <div class="text-3xl md:text-4xl font-bold text-center">
+        190
+       </div>
+       <div class="text-blue-800 text-sm text-center mt-2">
+        Pengesahan Anak
+       </div>
+      </div>
+     </div><!-- Charts -->
+     <div class="grid lg:grid-cols-2 gap-8"><!-- Bar Chart for Capil -->
+      <div class="bg-gray-50 rounded-2xl shadow-lg p-6 md:p-8">
+       <h3 class="font-heading text-lg md:text-xl font-bold text-blue-900 mb-6">Grafik Penerbitan Akta</h3>
+       <div class="relative h-64 md:h-72">
+        <svg viewbox="0 0 450 280" class="w-full h-full"><!-- Grid Lines --> <line x1="80" y1="40" x2="430" y2="40" stroke="#d1d5db" stroke-width="1" /> <line x1="80" y1="90" x2="430" y2="90" stroke="#d1d5db" stroke-width="1" /> <line x1="80" y1="140" x2="430" y2="140" stroke="#d1d5db" stroke-width="1" /> <line x1="80" y1="190" x2="430" y2="190" stroke="#d1d5db" stroke-width="1" /> <line x1="80" y1="240" x2="430" y2="240" stroke="#d1d5db" stroke-width="1" /> <!-- Y-axis Labels --> <text x="70" y="44" text-anchor="end" class="fill-gray-500" font-size="11">
+          8K
+         </text> <text x="70" y="94" text-anchor="end" class="fill-gray-500" font-size="11">
+          6K
+         </text> <text x="70" y="144" text-anchor="end" class="fill-gray-500" font-size="11">
+          4K
+         </text> <text x="70" y="194" text-anchor="end" class="fill-gray-500" font-size="11">
+          2K
+         </text> <text x="70" y="244" text-anchor="end" class="fill-gray-500" font-size="11">
+          0
+         </text> <!-- Bars with gradients --> <defs>
+          <lineargradient id="blueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+           <stop offset="0%" style="stop-color:#1a365d" />
+           <stop offset="100%" style="stop-color:#2c5282" />
+          </lineargradient>
+          <lineargradient id="grayGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+           <stop offset="0%" style="stop-color:#4b5563" />
+           <stop offset="100%" style="stop-color:#6b7280" />
+          </lineargradient>
+          <lineargradient id="pinkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+           <stop offset="0%" style="stop-color:#db2777" />
+           <stop offset="100%" style="stop-color:#ec4899" />
+          </lineargradient>
+          <lineargradient id="orangeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+           <stop offset="0%" style="stop-color:#ea580c" />
+           <stop offset="100%" style="stop-color:#f97316" />
+          </lineargradient>
+          <lineargradient id="yellowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+           <stop offset="0%" style="stop-color:#ca8a04" />
+           <stop offset="100%" style="stop-color:#eab308" />
+          </lineargradient>
+         </defs> <!-- Kelahiran: 7609 / 8000 * 200 = 190 --> <rect x="100" y="50" width="50" height="190" rx="4" fill="url(#blueGrad)" class="bar-chart-bar" /> <!-- Kematian: 1261 / 8000 * 200 = 31.5 --> <rect x="170" y="208" width="50" height="32" rx="4" fill="url(#grayGrad)" class="bar-chart-bar" /> <!-- Perkawinan: 1152 / 8000 * 200 = 28.8 --> <rect x="240" y="211" width="50" height="29" rx="4" fill="url(#pinkGrad)" class="bar-chart-bar" /> <!-- Perceraian: 26 / 8000 * 200 = 0.65 --> <rect x="310" y="239" width="50" height="1" rx="4" fill="url(#orangeGrad)" class="bar-chart-bar" /> <!-- Pengesahan: 190 / 8000 * 200 = 4.75 --> <rect x="380" y="235" width="50" height="5" rx="4" fill="url(#yellowGrad)" class="bar-chart-bar" /> <!-- X-axis Labels --> <text x="125" y="260" text-anchor="middle" class="fill-gray-600" font-size="9">
+          Kelahiran
+         </text> <text x="195" y="260" text-anchor="middle" class="fill-gray-600" font-size="9">
+          Kematian
+         </text> <text x="265" y="260" text-anchor="middle" class="fill-gray-600" font-size="9">
+          Perkawinan
+         </text> <text x="335" y="260" text-anchor="middle" class="fill-gray-600" font-size="9">
+          Perceraian
+         </text> <text x="405" y="260" text-anchor="middle" class="fill-gray-600" font-size="9">
+          Pengesahan
+         </text> <!-- Value Labels --> <text x="125" y="44" text-anchor="middle" class="fill-blue-900" font-size="11" font-weight="bold">
+          7.609
+         </text> <text x="195" y="202" text-anchor="middle" class="fill-gray-700" font-size="10" font-weight="bold">
+          1.261
+         </text> <text x="265" y="205" text-anchor="middle" class="fill-pink-700" font-size="10" font-weight="bold">
+          1.152
+         </text> <text x="335" y="233" text-anchor="middle" class="fill-orange-700" font-size="10" font-weight="bold">
+          26
+         </text> <text x="405" y="229" text-anchor="middle" class="fill-yellow-700" font-size="10" font-weight="bold">
+          190
+         </text>
+        </svg>
+       </div>
+      </div><!-- Pie Chart -->
+      <div class="bg-gray-50 rounded-2xl shadow-lg p-6 md:p-8">
+       <h3 class="font-heading text-lg md:text-xl font-bold text-blue-900 mb-6">Proporsi Layanan Pencatatan Sipil</h3>
+       <div class="flex flex-col lg:flex-row items-center justify-center gap-6">
+        <div class="relative w-48 h-48 md:w-56 md:h-56">
+         <svg viewbox="0 0 200 200" class="w-full h-full transform -rotate-90"><!-- Total: 10238 --> <!-- Kelahiran: 7609 = 74.3% = 267.5deg --> <circle cx="100" cy="100" r="80" fill="transparent" stroke="#1a365d" stroke-width="40" stroke-dasharray="267.5 360" stroke-dashoffset="0" class="pie-segment" /> <!-- Kematian: 1261 = 12.3% = 44.3deg --> <circle cx="100" cy="100" r="80" fill="transparent" stroke="#4b5563" stroke-width="40" stroke-dasharray="44.3 360" stroke-dashoffset="-267.5" class="pie-segment" /> <!-- Perkawinan: 1152 = 11.3% = 40.5deg --> <circle cx="100" cy="100" r="80" fill="transparent" stroke="#db2777" stroke-width="40" stroke-dasharray="40.5 360" stroke-dashoffset="-311.8" class="pie-segment" /> <!-- Perceraian + Pengesahan: 216 = 2.1% = 7.7deg --> <circle cx="100" cy="100" r="80" fill="transparent" stroke="#d69e2e" stroke-width="40" stroke-dasharray="7.7 360" stroke-dashoffset="-352.3" class="pie-segment" />
+         </svg>
+         <div class="absolute inset-0 flex items-center justify-center">
+          <div class="text-center">
+           <div class="text-2xl md:text-3xl font-bold text-blue-900">
+            10.238
+           </div>
+           <div class="text-sm text-gray-600">
+            Total Akta
+           </div>
+          </div>
+         </div>
+        </div><!-- Legend -->
+        <div class="space-y-3">
+         <div class="flex items-center space-x-3">
+          <div class="w-4 h-4 rounded bg-blue-900"></div><span class="text-gray-700">Kelahiran (74.3%)</span>
+         </div>
+         <div class="flex items-center space-x-3">
+          <div class="w-4 h-4 rounded bg-gray-600"></div><span class="text-gray-700">Kematian (12.3%)</span>
+         </div>
+         <div class="flex items-center space-x-3">
+          <div class="w-4 h-4 rounded bg-pink-600"></div><span class="text-gray-700">Perkawinan (11.3%)</span>
+         </div>
+         <div class="flex items-center space-x-3">
+          <div class="w-4 h-4 rounded bg-yellow-500"></div><span class="text-gray-700">Lainnya (2.1%)</span>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div><!-- Capil Summary Table -->
+     <div class="mt-8 bg-white rounded-2xl shadow-lg overflow-hidden">
+      <div class="p-6 bg-gradient-to-r from-yellow-500 to-yellow-400">
+       <h3 class="font-heading text-xl font-bold text-blue-900">Tabel Ringkasan Pelayanan Pencatatan Sipil</h3>
+      </div>
+      <div class="overflow-x-auto">
+       <table class="w-full">
+        <thead>
+         <tr class="bg-gray-50">
+          <th class="px-6 py-4 text-left text-sm font-bold text-blue-900 uppercase tracking-wider">No</th>
+          <th class="px-6 py-4 text-left text-sm font-bold text-blue-900 uppercase tracking-wider">Jenis Akta</th>
+          <th class="px-6 py-4 text-right text-sm font-bold text-blue-900 uppercase tracking-wider">Jumlah</th>
+         </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-100">
+         <tr class="hover:bg-yellow-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">1</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">Cetak Akta Kelahiran</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">7.609</td>
+         </tr>
+         <tr class="hover:bg-yellow-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">2</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">Cetak Akta Kematian</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">1.261</td>
+         </tr>
+         <tr class="hover:bg-yellow-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">3</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">Cetak Akta Perkawinan</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">1.152</td>
+         </tr>
+         <tr class="hover:bg-yellow-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">4</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">Cetak Akta Perceraian</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">26</td>
+         </tr>
+         <tr class="hover:bg-yellow-50 transition-colors">
+          <td class="px-6 py-4 text-gray-600">5</td>
+          <td class="px-6 py-4 text-gray-800 font-medium">Pengesahan Anak</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900">190</td>
+         </tr>
+         <tr class="bg-blue-50">
+          <td class="px-6 py-4"></td>
+          <td class="px-6 py-4 text-gray-900 font-bold">TOTAL PELAYANAN</td>
+          <td class="px-6 py-4 text-right font-bold text-blue-900 text-xl">10.238</td>
+         </tr>
+        </tbody>
+       </table>
+      </div>
+     </div>
+    </div>
+   </section><!-- Section Divider -->
+   <div class="section-divider"></div><!-- Transparansi Section -->
+   <section id="transparansi" class="py-16 md:py-24 bg-gray-50 page-section">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><!-- Section Header -->
+     <div class="text-center mb-12"><span class="inline-block bg-green-100 text-green-800 px-4 py-1 rounded-full text-sm font-semibold mb-4"> 🏛️ Akuntabilitas Publik </span>
+      <h2 class="font-heading text-2xl md:text-4xl font-bold text-blue-900 mb-4">Info &amp; Transparansi</h2>
+     </div><!-- Info Card -->
+     <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 mb-12">
+      <div class="flex flex-col md:flex-row items-center gap-8">
+       <div class="w-24 h-24 md:w-32 md:h-32 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+        <svg class="w-12 h-12 md:w-16 md:h-16 text-blue-900" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+        </svg>
+       </div>
+       <div class="text-center md:text-left">
+        <h3 class="font-heading text-xl md:text-2xl font-bold text-blue-900 mb-4">Wujud Transparansi Pelayanan Publik</h3>
+        <p class="text-gray-600 leading-relaxed">Data ini merupakan akumulasi pelayanan administrasi kependudukan dan pencatatan sipil yang dilaksanakan sepanjang <strong>Tahun 2025</strong> sebagai wujud transparansi dan akuntabilitas pelayanan publik. Seluruh data disajikan secara terbuka untuk kepentingan masyarakat Kabupaten Kepulauan Tanimbar.</p>
+       </div>
+      </div>
+     </div><!-- Commitment Cards -->
+     <h3 class="font-heading text-xl md:text-2xl font-bold text-blue-900 text-center mb-8">Komitmen Pelayanan Kami</h3>
+     <div class="grid grid-cols-2 md:grid-cols-4 gap-6"><!-- Cepat -->
+      <div class="bg-white rounded-xl p-6 shadow-lg card-hover text-center">
+       <div class="commitment-icon">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+        </svg>
+       </div>
+       <h4 class="font-bold text-blue-900 text-lg mb-2">Cepat</h4>
+       <p class="text-gray-600 text-sm">Pelayanan tepat waktu sesuai SOP</p>
+      </div><!-- Akurat -->
+      <div class="bg-white rounded-xl p-6 shadow-lg card-hover text-center">
+       <div class="commitment-icon">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+       </div>
+       <h4 class="font-bold text-blue-900 text-lg mb-2">Akurat</h4>
+       <p class="text-gray-600 text-sm">Data valid dan dapat dipertanggungjawabkan</p>
+      </div><!-- Transparan -->
+      <div class="bg-white rounded-xl p-6 shadow-lg card-hover text-center">
+       <div class="commitment-icon">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+        </svg>
+       </div>
+       <h4 class="font-bold text-blue-900 text-lg mb-2">Transparan</h4>
+       <p class="text-gray-600 text-sm">Informasi terbuka untuk publik</p>
+      </div><!-- Gratis -->
+      <div class="bg-white rounded-xl p-6 shadow-lg card-hover text-center">
+       <div class="commitment-icon bg-gradient-to-br from-yellow-500 to-yellow-400">
+        <svg class="w-7 h-7 text-blue-900" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+       </div>
+       <h4 class="font-bold text-blue-900 text-lg mb-2">Gratis</h4>
+       <p class="text-gray-600 text-sm">Sesuai ketentuan yang berlaku</p>
+      </div>
+     </div><!-- Total Summary -->
+     <div class="mt-12 bg-gradient-to-r from-blue-900 to-blue-800 rounded-2xl p-8 md:p-12 text-white text-center">
+      <h3 class="font-heading text-xl md:text-2xl font-bold mb-6">Total Pelayanan Tahun 2025</h3>
+      <div class="grid md:grid-cols-3 gap-6">
+       <div class="bg-white/10 rounded-xl p-6">
+        <div class="text-3xl md:text-4xl font-bold text-yellow-400">
+         60.933
+        </div>
+        <div class="text-blue-200 mt-2">
+         Pendaftaran Penduduk
+        </div>
+       </div>
+       <div class="bg-white/10 rounded-xl p-6">
+        <div class="text-3xl md:text-4xl font-bold text-yellow-400">
+         10.238
+        </div>
+        <div class="text-blue-200 mt-2">
+         Pencatatan Sipil
+        </div>
+       </div>
+       <div class="bg-yellow-500 rounded-xl p-6">
+        <div class="text-3xl md:text-4xl font-bold text-blue-900">
+         71.171
+        </div>
+        <div class="text-blue-800 mt-2 font-semibold">
+         Total Keseluruhan
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="gradient-header py-8 md:py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex flex-col items-center text-center"><!-- Logo & Title -->
+      <div class="flex items-center space-x-3 mb-4">
+       <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md">
+        <svg class="w-7 h-7 text-blue-900" viewbox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7v10c0 5.55 3.84 10.74 10 12 6.16-1.26 10-6.45 10-12V7l-10-5zm0 2.18l8 4v8.82c0 4.53-3.13 8.72-8 9.88-4.87-1.16-8-5.35-8-9.88V8.18l8-4z" /> <path d="M12 6c-2.21 0-4 1.79-4 4 0 1.95 1.4 3.57 3.25 3.92V17h1.5v-3.08c1.85-.35 3.25-1.97 3.25-3.92 0-2.21-1.79-4-4-4zm0 6c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z" />
+        </svg>
+       </div>
+       <div>
+        <h4 class="text-white font-heading font-bold text-lg">DISDUKCAPIL</h4>
+        <p class="text-blue-200 text-sm">Kab. Kepulauan Tanimbar</p>
+       </div>
+      </div>
+      <p id="footer-text" class="text-blue-100 mb-4">© 2025 Dinas Kependudukan dan Pencatatan Sipil<br>
+        Kabupaten Kepulauan Tanimbar</p>
+      <div class="flex items-center space-x-2 text-yellow-400 text-sm">
+       <svg class="w-4 h-4" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+       </svg><span>Data bersifat informatif dan resmi</span>
+      </div>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <script>
+    // Default configuration
+    const defaultConfig = {
+      main_title: 'Informasi Pelayanan Administrasi Kependudukan',
+      subtitle: 'Dinas Kependudukan dan Pencatatan Sipil\nKabupaten Kepulauan Tanimbar',
+      footer_text: '© 2025 Dinas Kependudukan dan Pencatatan Sipil\nKabupaten Kepulauan Tanimbar',
+      background_color: '#f7fafc',
+      surface_color: '#ffffff',
+      text_color: '#1a202c',
+      primary_color: '#1a365d',
+      accent_color: '#d69e2e'
+    };
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      // Close mobile menu when clicking a link
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+    }
+
+    // Counter animation
+    function animateCounters() {
+      const counters = document.querySelectorAll('.counter');
+      
+      counters.forEach(counter => {
+        const target = parseInt(counter.getAttribute('data-target'));
+        if (isNaN(target)) return;
+        
+        const duration = 2000;
+        const step = target / (duration / 16);
+        let current = 0;
+        
+        const updateCounter = () => {
+          current += step;
+          if (current < target) {
+            counter.textContent = Math.floor(current).toLocaleString('id-ID');
+            requestAnimationFrame(updateCounter);
+          } else {
+            counter.textContent = target.toLocaleString('id-ID');
+          }
+        };
+        
+        updateCounter();
+      });
+    }
+
+    // Intersection Observer for animations
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          entry.target.style.animation = 'fadeInUp 0.8s ease-out forwards';
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.page-section').forEach(section => {
+      observer.observe(section);
+    });
+
+    // Start counter animation when hero is visible
+    const heroObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          setTimeout(animateCounters, 500);
+          heroObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.3 });
+
+    const heroSection = document.getElementById('beranda');
+    if (heroSection) {
+      heroObserver.observe(heroSection);
+    }
+
+    // Smooth scroll for navigation
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          const navHeight = document.getElementById('main-nav').offsetHeight;
+          const targetPosition = targetElement.offsetTop - navHeight;
+          window.scrollTo({
+            top: targetPosition,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Active nav link highlighting
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      const navHeight = document.getElementById('main-nav').offsetHeight;
+      
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - navHeight - 100;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // onConfigChange function - updates UI based on config
+    async function onConfigChange(config) {
+      // Update main title
+      const mainTitle = document.getElementById('main-title');
+      if (mainTitle) {
+        mainTitle.textContent = config.main_title || defaultConfig.main_title;
+      }
+
+      // Update subtitle
+      const subtitle = document.getElementById('subtitle');
+      if (subtitle) {
+        const subtitleText = config.subtitle || defaultConfig.subtitle;
+        subtitle.innerHTML = subtitleText.replace(/\n/g, '<br>');
+      }
+
+      // Update footer text
+      const footerText = document.getElementById('footer-text');
+      if (footerText) {
+        const footerContent = config.footer_text || defaultConfig.footer_text;
+        footerText.innerHTML = footerContent.replace(/\n/g, '<br>');
+      }
+
+      // Apply colors
+      const bgColor = config.background_color || defaultConfig.background_color;
+      const surfaceColor = config.surface_color || defaultConfig.surface_color;
+      const textColor = config.text_color || defaultConfig.text_color;
+      const primaryColor = config.primary_color || defaultConfig.primary_color;
+      const accentColor = config.accent_color || defaultConfig.accent_color;
+
+      // Apply background color to sections
+      document.querySelectorAll('.bg-gray-50').forEach(el => {
+        el.style.backgroundColor = bgColor;
+      });
+
+      // Apply surface color to cards
+      document.querySelectorAll('.bg-white, .stat-card').forEach(el => {
+        if (!el.closest('.gradient-header') && !el.closest('.gradient-hero')) {
+          el.style.backgroundColor = surfaceColor;
+        }
+      });
+
+      // Apply text color
+      document.querySelectorAll('.text-gray-800, .text-gray-700, .text-gray-600').forEach(el => {
+        el.style.color = textColor;
+      });
+    }
+
+    // Initialize Element SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig: defaultConfig,
+        onConfigChange: onConfigChange,
+        mapToCapabilities: (config) => ({
+          recolorables: [
+            {
+              get: () => config.background_color || defaultConfig.background_color,
+              set: (value) => {
+                config.background_color = value;
+                window.elementSdk.setConfig({ background_color: value });
+              }
+            },
+            {
+              get: () => config.surface_color || defaultConfig.surface_color,
+              set: (value) => {
+                config.surface_color = value;
+                window.elementSdk.setConfig({ surface_color: value });
+              }
+            },
+            {
+              get: () => config.text_color || defaultConfig.text_color,
+              set: (value) => {
+                config.text_color = value;
+                window.elementSdk.setConfig({ text_color: value });
+              }
+            },
+            {
+              get: () => config.primary_color || defaultConfig.primary_color,
+              set: (value) => {
+                config.primary_color = value;
+                window.elementSdk.setConfig({ primary_color: value });
+              }
+            },
+            {
+              get: () => config.accent_color || defaultConfig.accent_color,
+              set: (value) => {
+                config.accent_color = value;
+                window.elementSdk.setConfig({ accent_color: value });
+              }
+            }
+          ],
+          borderables: [],
+          fontEditable: undefined,
+          fontSizeable: undefined
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ['main_title', config.main_title || defaultConfig.main_title],
+          ['subtitle', config.subtitle || defaultConfig.subtitle],
+          ['footer_text', config.footer_text || defaultConfig.footer_text]
+        ])
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9bc8e35c1472c0de',t:'MTc2ODE4MTQyMi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
